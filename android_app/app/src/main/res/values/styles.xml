@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 无 ActionBar（去掉顶部蓝色标题栏），状态栏透明 + 深色图标，内容从屏幕最顶部自然延伸到状态栏区域 -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#1E5AA8</item>
+        <item name="android:colorPrimaryDark">#E9F2FF</item>
+        <item name="android:colorAccent">#2E8BFF</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F4F6FA</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

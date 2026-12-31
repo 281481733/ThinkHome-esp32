@@ -1,0 +1,46 @@
+# 敏感信息与私人令牌
+ha_token.txt
+*.token
+.env
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.workbuddy/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# Arduino / ESP32 构建产物
+sketch/build/
+*.o
+*.d
+*.elf
+*.map
+sketch/thinkhome_esp32_all_devices/*.bin
+
+# Android Gradle 构建产物与本地配置
+android_app/.gradle/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+android_app/.idea/
+
+# 手册生成中间目录（交付件在根目录）
+output/
+
+# 调试截图（保留 inspect/ 下的脚本与页面）
+inspect/*.png
+inspect/*.jpg
+inspect/*.jpeg
+
+# 打包产物与历史 APK（仅根目录最新脱敏 APK 随仓库发布）
+智家控制-全部资料.zip
+local_apks/
+
+# 本机私有配置（WiFi / 巴法云 UID）与现场状态快照
+local_config.h
+inspect/live_state.json
