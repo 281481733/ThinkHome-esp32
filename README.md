@@ -21,7 +21,7 @@
 | `thinkhome_esp32_all_devices.ino`、`web_page.h` | 最新 ESP32 固件与内置网页源码 |
 | `sketch/thinkhome_esp32_all_devices/` | 可直接编译的 Arduino 工程目录 |
 | `android_app/` | 原生安卓 Gradle 工程（`com.thinkhome.panel`） |
-| `智家控制-v10.0.apk` | 最新脱敏安卓安装包（可直接覆盖安装） |
+| `智家控制-v10.0.apk` | 最新安卓安装包（可直接覆盖安装） |
 | `智家控制操作手册.docx` / `.md` | 完整操作手册（含巴法云设置） |
 | `thinkhome_*.py`、`thinkhome_proto/` | 协议抓包、面板绑定、HA 检查、巴法云桥接等工具与原型 |
 | `inspect/` | 网页渲染与静态检查脚本 |
